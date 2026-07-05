@@ -1,0 +1,65 @@
+.transfer-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.transfer-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.transfer-card h3 {
+  color: #002147;
+  margin-bottom: 20px;
+}
+
+.transfer-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.transfer-card label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #444;
+}
+
+.transfer-card input {
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.transfer-card input:focus {
+  outline: none;
+  border-color: #f58220;
+}
+
+.transfer-card button {
+  background: #f58220;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.transfer-card button:hover {
+  background: #d96e12;
+}
+
+@media (max-width: 768px) {
+  .transfer-container {
+    width: 100%;
+  }
+
+  .transfer-card {
+    padding: 20px;
+  }
+}

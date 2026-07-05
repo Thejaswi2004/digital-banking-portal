@@ -1,0 +1,10 @@
+function AccountCard({ title, amount }) {
+  return (
+    <div className="card">
+      <h3>{title}</h3>
+      <p>{amount}</p>
+    </div>
+  );
+}
+
+export default AccountCard;

@@ -1,0 +1,46 @@
+.search-box {
+  width: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.transaction-table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+
+.transaction-table th {
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+}
+
+.transaction-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.credit-badge {
+  background: green;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.debit-badge {
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.credit-badge {
+  color: green;
+  font-weight: 700;
+}
+
+.debit-badge {
+  color: red;
+  font-weight: 700;
+}
